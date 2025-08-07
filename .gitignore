@@ -1,0 +1,14 @@
+# Ignorar carpeta de compilación de Maven
+target/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración de IDEs
+.idea/
+*.iml
+.vscode/
+
+# Archivos temporales y logs
+*.log
